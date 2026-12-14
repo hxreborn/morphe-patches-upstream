@@ -2068,6 +2068,9 @@ Second \"item\" text"</string>
   <string name="morphe_daily_video_limit_max_summary">Максимальное количество уникальных видео для просмотра в день перед скрытием лент. Сбрасывается автоматически в полночь</string>
   <string name="morphe_daily_video_limit_reached_message">Дневной лимит видео исчерпан (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">Логирование RenderNext</string>
+  <string name="morphe_debug_render_next_summary">Логирует представления, тексты и изображения, которые RenderNext отрисовывает для каждого компонента макета. Это может помочь найти внутренние части компонентов, которые не отображаются в логах Litho</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Логирует тексты, отрисовываемые на экране, которые могут включать пользовательские данные, такие как название вашего канала и комментарии"</string>
   <string name="morphe_debug_save_push_notifications_title">Сохранять push-уведомления</string>
   <string name="morphe_debug_save_push_notifications_summary">Сохраняет полученные push-уведомления в файл в данных приложения. Файл может содержать конфиденциальную информацию, такую как тексты уведомлений и названия каналов</string>
   <string name="morphe_debug_saved_push_notifications_title">Экспорт сохраненных push-уведомлений</string>

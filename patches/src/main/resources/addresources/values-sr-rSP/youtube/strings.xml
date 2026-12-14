@@ -2068,6 +2068,9 @@ Second \"item\" text"</string>
   <string name="morphe_daily_video_limit_max_summary">Максималан број јединствених видео записа за гледање по дану пре скривања фидова. Аутоматски се ресетује у поноћ</string>
   <string name="morphe_daily_video_limit_reached_message">Достигнут је дневни лимит видео записа (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext забележивање</string>
+  <string name="morphe_debug_render_next_summary">Забележива приказе, текстове и слике које RenderNext црта за сваку компоненту распореда. Ово може помоћи у проналажењу унутрашњих делова компоненти које Litho забележивање не приказује</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Забележива текстове нацртане на екрану, што може укључивати корисничке податке као што су име вашег канала и коментари"</string>
   <string name="morphe_debug_save_push_notifications_title">Сачувај пуш обавештења</string>
   <string name="morphe_debug_save_push_notifications_summary">Чува примљена пуш обавештења у датотеку у подацима апликације. Датотека може садржати приватне информације, као што су текстови обавештења и називи канала</string>
   <string name="morphe_debug_saved_push_notifications_title">Извези сачувана пуш обавештења</string>

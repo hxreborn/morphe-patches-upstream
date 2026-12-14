@@ -2067,6 +2067,9 @@ Second \"item\" text"</string>
   <string name="morphe_daily_video_limit_max_summary">ຈຳນວນວິດີໂອທີ່ບໍ່ຊ້ຳກັນສູງສຸດທີ່ຈະເບິ່ງຕໍ່ມື້ ກ່ອນທີ່ຈະເຊື່ອງ feed. ຈະຖືກຣີເຊັດໂດຍອັດຕະໂນມັດໃນເວລາທ່ຽງຄືນ</string>
   <string name="morphe_daily_video_limit_reached_message">ຮອດຂີດຈຳກັດວິດີໂອປະຈຳວັນແລ້ວ (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">ການບັນທຶກ RenderNext</string>
+  <string name="morphe_debug_render_next_summary">ບັນທຶກມຸມມອງ, ຂໍ້ຄວາມ ແລະ ຮູບພາບທີ່ RenderNext ແຕ້ມສຳລັບແຕ່ລະສ່ວນປະກອບຂອງເລআອັດ. ສິ່ງນີ້ສາມາດຊ່ວຍຊອກຫາສ່ວນປະກອບພາຍໃນທີ່ການບັນທຶກຂອງ Litho ບໍ່ໄດ້ສະແດງ</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"ບັນທຶກຂໍ້ຄວາມທີ່ຖືກແຕ້ມເທິງໜ້າຈໍ, ເຊິ່ງອາດຈະລວມມີຂໍ້ມູນຜູ້ໃຊ້ ເຊັ່ນ: ຊື່ຊ່ອງ ແລະ ຄຳຄິດເຫັນຂອງທ່ານ"</string>
   <string name="morphe_debug_save_push_notifications_title">ບັນທຶກການແຈ້ງເຕືອນ push</string>
   <string name="morphe_debug_save_push_notifications_summary">ບັນທຶກການແຈ້ງເຕືອນ push ທີ່ໄດ້ຮັບລົງໃນໄຟລ໌ໃນຂໍ້ມູນແອັບ. ໄຟລ໌ດັ່ງກ່າວອາດມີຂໍ້ມູນສ່ວນຕົວ ເຊັ່ນ: ຂໍ້ຄວາມການແຈ້ງເຕືອນ ແລະ ຊື່ຊ່ອງທາງ</string>
   <string name="morphe_debug_saved_push_notifications_title">ສົ່ງອອກການແຈ້ງເຕືອນ push ທີ່ບັນທຶກໄວ້</string>

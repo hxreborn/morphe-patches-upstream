@@ -2068,6 +2068,9 @@ Second \"item\" text"</string>
   <string name="morphe_daily_video_limit_max_summary">ፊዶችን ከመደበቅ በፊት በቀን ውስጥ የሚታዩ ከፍተኛ ልዩ የቪዲዮዎች ብዛት። እኩለ ሌሊት ላይ በራሱ ይቀየራል</string>
   <string name="morphe_daily_video_limit_reached_message">የዕለታዊ ቪዲዮ ገደብ ላይ ደረሰ (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">የRenderNext የሎግ መዝገብ</string>
+  <string name="morphe_debug_render_next_summary">RenderNext ለእያንዳንዱ የሌይአውት አካል የሚስላቸውን እይታዎች፣ ጽሑፎች እና ምስሎች ይመዘግባል። ይህ Litho logging የማይያሳያቸውን የአካላትን ውስጣዊ ክፍሎች ለማግኘት ይረዳል</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"በስክሪኑ ላይ የሚሳሉ ጽሑፎችን ይመዘግባል፣ ይህም እንደ የቻናል ስምዎ እና አስተያየቶች ያሉ የተጠቃሚ መረጃዎችን ሊያካትት ይችላል"</string>
   <string name="morphe_debug_save_push_notifications_title">የፑሽ ማሳወቂያዎችን አስቀምጥ</string>
   <string name="morphe_debug_save_push_notifications_summary">የደረሱ የፑሽ ማሳወቂያዎችን በऐप ዳታ ውስጥ ወደ ፋይል ያስቀምጣል። ፋይሉ እንደ ማሳወቂያ ጽሁፎች እና የቻናል ስሞች ያሉ የግል መረጃዎችን ሊያካትት ይችላል</string>
   <string name="morphe_debug_saved_push_notifications_title">የተቀመጡ የፑሽ ማሳወቂያዎችን ላክ</string>

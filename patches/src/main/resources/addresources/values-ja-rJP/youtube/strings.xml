@@ -2069,6 +2069,9 @@ AI について扱っているだけのチャンネルや、動画の一部に A
   <string name="morphe_daily_video_limit_max_summary">フィードを非表示にする前に1日に視聴できるユニークな動画の最大数です。深夜に自動的にリセットされます</string>
   <string name="morphe_daily_video_limit_reached_message">1日の動画制限に達しました (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext ログ出力</string>
+  <string name="morphe_debug_render_next_summary">RenderNext が各レイアウトコンポーネントに描画するビュー、テキスト、画像をログに記録します。これにより、Litho のログには表示されないコンポーネントの内部パーツを特定するのに役立ちます</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"画面上に描画されたテキストをログに記録します。これには、チャンネル名やコメントなどのユーザーデータが含まれる場合があります"</string>
   <string name="morphe_debug_save_push_notifications_title">プッシュ通知を保存</string>
   <string name="morphe_debug_save_push_notifications_summary">受信したプッシュ通知をアプリデータのファイルに保存します。このファイルには、通知テキストやチャネル名などの個人情報が含まれる場合があります</string>
   <string name="morphe_debug_saved_push_notifications_title">保存済みプッシュ通知をエクスポート</string>

@@ -2067,6 +2067,9 @@ Lista jest pobierana z GitHuba, a filmy są filtrowane na Twoim urządzeniu"</st
   <string name="morphe_daily_video_limit_max_summary">Maksymalna liczba unikalnych filmów do obejrzenia dziennie przed ukryciem kart. Resetuje się automatycznie o północy</string>
   <string name="morphe_daily_video_limit_reached_message">Osiągnięto dzienny limit filmów (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">Logowanie RenderNext</string>
+  <string name="morphe_debug_render_next_summary">Loguje widoki, teksty i obrazy, które RenderNext rysuje dla każdego komponentu układu. Może to pomóc w znalezieniu wewnętrznych części komponentów, których logowanie Litho nie wyświetla</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Loguje teksty rysowane na ekranie, co może obejmować dane użytkownika, takie jak nazwa kanału i komentarze"</string>
   <string name="morphe_debug_save_push_notifications_title">Zapisuj powiadomienia push</string>
   <string name="morphe_debug_save_push_notifications_summary">Zapisuje otrzymane powiadomienia push do pliku w danych aplikacji. Plik może zawierać prywatne informacje, takie jak treści powiadomień i nazwy kanałów</string>
   <string name="morphe_debug_saved_push_notifications_title">Eksportuj zapisane powiadomienia push</string>

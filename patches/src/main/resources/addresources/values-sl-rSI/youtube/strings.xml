@@ -2068,6 +2068,9 @@ Seznam se prenese iz GitHub-a, videoposnetki pa se filtrirajo na vaši napravi"<
   <string name="morphe_daily_video_limit_max_summary">Maksimalno število edinstvenih videoposnetkov za ogled na dan pred skrivanjem feedov. Samodejno se ponastavi ob polnoči</string>
   <string name="morphe_daily_video_limit_reached_message">Dosegli ste dnevno omejitev videoposnetkov (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext beleževanje</string>
+  <string name="morphe_debug_render_next_summary">Beleži poglede, besedila in slike, ki jih RenderNext nariše za vsako komponento razporeda. To lahko pomaga pri iskanju notranjih delov komponent, ki jih Litho beleževanje ne prikaže</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Beleži besedila, narisana na zaslonu, kar lahko vključuje uporabniške podatke, kot so ime vašega kanala in komentarji"</string>
   <string name="morphe_debug_save_push_notifications_title">Shrani potisna obvestila</string>
   <string name="morphe_debug_save_push_notifications_summary">Prejete potisna obvestila shrani v datoteko v podatkih aplikacije. Datoteka lahko vsebuje zasebne informacije, kot so besedila obvestil in imena kanalov</string>
   <string name="morphe_debug_saved_push_notifications_title">Izvozi shranjena potisna obvestila</string>

@@ -2068,6 +2068,9 @@ Liste GitHub'dan indirilir ve videolar cihazınızda filtrelenir"</string>
   <string name="morphe_daily_video_limit_max_summary">Akışları gizlemeden önce günde izlenebilecek maksimum benzersiz video sayısı. Gece yarısı otomatik olarak sıfırlanır</string>
   <string name="morphe_daily_video_limit_reached_message">Günlük video sınırına ulaşıldı (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext günlüğü</string>
+  <string name="morphe_debug_render_next_summary">RenderNext\'in her düzen bileşeni için çizdiği görünümleri, metinleri ve görüntüleri günlüğe kaydeder. Bu, Litho günlüğünün göstermediği bileşenlerin iç kısımlarını bulmaya yardımcı olabilir</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Ekran üzerine çizilen ve kanal adınız ile yorumlarınız gibi kullanıcı verilerini içerebilen metinleri günlüğe kaydeder"</string>
   <string name="morphe_debug_save_push_notifications_title">Anlık bildirimleri kaydet</string>
   <string name="morphe_debug_save_push_notifications_summary">Alınan anlık bildirimleri uygulama verilerindeki bir dosyaya kaydeder. Dosya; bildirim metinleri ve kanal adları gibi özel bilgiler içerebilir</string>
   <string name="morphe_debug_saved_push_notifications_title">Kaydedilen anlık bildirimleri dışa aktar</string>

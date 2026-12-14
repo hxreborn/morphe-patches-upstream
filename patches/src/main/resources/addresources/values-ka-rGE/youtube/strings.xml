@@ -2068,6 +2068,9 @@ Android-ის ხელმისაწვდომობის პარამ�
   <string name="morphe_daily_video_limit_max_summary">უნიკალური ვიდეოების მაქსიმალური რაოდენობა დღეში, სანამ ფიდები დამალვას მოხდება. ავტომატურად ამის resetting acontece შუაღამისას</string>
   <string name="morphe_daily_video_limit_reached_message">ვიდეოების დღიური ლიმიტი исчерფულია (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext-ის ლოგირება</string>
+  <string name="morphe_debug_render_next_summary">ლოგირებს იმ ხედებს, ტექსტებსა და სურათებს, რომლებსაც RenderNext ხატავს თითოეული განლაგების კომპონენტისთვის. ეს დაგეხმარებათ კომპონენტების იმ შიდა ნაწილების პოვნაში, რომლებსაც Litho-ს ლოგირება არ აჩვენებს</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"ლოგირებს ეკრანზე დახატულ ტექსტებს, რაც შეიძლება მოიცავდეს მომხმარებლის მონაცემებს, როგორიცაა თქვენი არხის სახელი და კომენტარები"</string>
   <string name="morphe_debug_save_push_notifications_title">Push შეტყობინებების შენახვა</string>
   <string name="morphe_debug_save_push_notifications_summary">ინახავს მიღებულ push შეტყობინებებს ფაილში, რომელიც განთავსებულია აპლიკაციის მონაცემებში. ფაილი შეიძლება შეიცავდეს კონფიდენციალურ ინფორმაციას, როგორიცაა შეტყობინებების ტექსტები და არხების სახელები</string>
   <string name="morphe_debug_saved_push_notifications_title">შენახული push შეტყობინებების ექსპორტი</string>

@@ -2068,6 +2068,9 @@ Android 辅助功能设置和发布商的刻意放置可能会优先生效。通
   <string name="morphe_daily_video_limit_max_summary">在隐藏 Feed 之前每天可观看的唯一视频最大数量。将在午夜自动重置</string>
   <string name="morphe_daily_video_limit_reached_message">已达到每日视频上限 (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext 日志记录</string>
+  <string name="morphe_debug_render_next_summary">记录 RenderNext 为每个布局组件绘制的视图、文本和图像。这有助于查找 Litho 日志记录未显示的组件内部部分</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"记录屏幕上绘制的文本，其中可能包含用户数据，例如您的频道名称和评论"</string>
   <string name="morphe_debug_save_push_notifications_title">保存推送通知</string>
   <string name="morphe_debug_save_push_notifications_summary">将接收到的推送通知保存到应用数据文件中。该文件可能包含私密信息，例如通知文本和频道名称</string>
   <string name="morphe_debug_saved_push_notifications_title">导出已保存的推送通知</string>

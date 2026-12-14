@@ -2068,6 +2068,9 @@ Settings → Playback (বা Autoplay) → Autoplay next video"</string>
   <string name="morphe_daily_video_limit_max_summary">ফিডবোৰ লুকুৱাৰ আগতে প্ৰতিদিনত চোৱাৰ বাবে অনন্য ভিডিঅ\'ৰ সৰ্বাধিক সংখ্যা। মাজৰাতি স্বয়ংক্ৰিয়ভাৱে ৰিছেট হয়</string>
   <string name="morphe_daily_video_limit_reached_message">দৈনিক ভিডিঅ\'ৰ সীমা সম্পূৰ্ণ হৈছে (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext লগিং</string>
+  <string name="morphe_debug_render_next_summary">প্ৰতিটো লেআউট কম্পোনেন্টৰ বাবে RenderNext-এ যিবোৰ ভিউ, টেক্সট আৰু ইমেজ অংকন কৰে তাৰ লগ ৰাখে। Litho লগিংত দেখা নাযোৱা কম্পোনেন্টৰ ভিতৰৰ অংশবোৰ বিচাৰি পাবলৈ ই সহায় কৰিব পাৰে</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"স্ক্ৰীনত অংকন কৰা টেক্সটবোৰৰ লগ ৰাখে, যাৰ ভিতৰত আপোনাৰ চেনেলৰ নাম আৰু মন্তব্যৰ দৰে ব্যৱহাৰকাৰীৰ ডাটা অন্তৰ্ভুক্ত থাকিব পাৰে"</string>
   <string name="morphe_debug_save_push_notifications_title">পুছ নোটিফিকেচন সংৰক্ষণ কৰক</string>
   <string name="morphe_debug_save_push_notifications_summary">প্ৰাপ্ত পুছ নোটিফিকেচনবোৰক এপ ডাটাৰ এটা ফাইলত সংৰক্ষণ কৰে। ফাইলটোত গোপনীয় তথ্য থাকিব পাৰে, যেনে নোটিফিকেচনৰ পাঠ আৰু চেনেলৰ নাম</string>
   <string name="morphe_debug_saved_push_notifications_title">সংৰক্ষিত পুছ নোটিফিকেচন এক্সপৰ্ট কৰক</string>

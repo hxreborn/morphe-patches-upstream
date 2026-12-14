@@ -2068,6 +2068,9 @@ Ro'yxat GitHub'dan yuklab olinadi va videolar qurilmangizda filtrlanadi"</string
   <string name="morphe_daily_video_limit_max_summary">Feedlarni yashirishdan oldin kuniga ko\'rish mumkin bo\'lgan noyob videolarning maksimal soni. Yarim tunda avtomatik ravishda tiklanadi</string>
   <string name="morphe_daily_video_limit_reached_message">Kunlik video limiti yetdi (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext loglari</string>
+  <string name="morphe_debug_render_next_summary">RenderNext har bir maket komponenti uchun chizadigan ko\'rinishlar, matnlar va tasvirlarni loglaydi. Bu Litho loglarida ko\'rinmaydigan komponentlarning ichki qismlarini topishga yordam berishi mumkin</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Ekranda chizilgan matnlarni loglaydi, bunga foydalanuvchi ma'lumotlari, masalan, kanalingiz nomi va izohlar kirishi mumkin"</string>
   <string name="morphe_debug_save_push_notifications_title">Push-bildirishnomalarni saqlash</string>
   <string name="morphe_debug_save_push_notifications_summary">Qabul qilingan push-bildirishnomalarni ilova ma\'lumotlaridagi faylga saqlaydi. Fayl bildirishnoma matnlari va kanal nomlari kabi shaxsiy ma\'lumotlarni o\'z ichiga olishi mumkin</string>
   <string name="morphe_debug_saved_push_notifications_title">Saqlangan push-bildirishnomalarni eksport qilish</string>

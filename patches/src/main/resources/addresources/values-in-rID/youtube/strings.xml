@@ -2068,6 +2068,9 @@ Daftar diunduh dari GitHub dan video difilter di perangkat Anda"</string>
   <string name="morphe_daily_video_limit_max_summary">Jumlah maksimum video unik yang ditonton per hari sebelum menyembunyikan feed. Direset otomatis pada tengah malam</string>
   <string name="morphe_daily_video_limit_reached_message">Batas video harian tercapai (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">Pencatatan RenderNext</string>
+  <string name="morphe_debug_render_next_summary">Mencatat tampilan, teks, dan gambar yang digambar RenderNext untuk setiap komponen tata letak. Ini dapat membantu menemukan bagian dalam komponen yang tidak ditampilkan oleh pencatatan Litho</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Mencatat teks yang digambar di layar, yang dapat menyertakan data pengguna seperti nama channel dan komentar Anda"</string>
   <string name="morphe_debug_save_push_notifications_title">Simpan notifikasi dorong</string>
   <string name="morphe_debug_save_push_notifications_summary">Menyimpan notifikasi dorong yang diterima ke file di data aplikasi. File tersebut dapat menyertakan informasi pribadi, seperti teks notifikasi dan nama saluran</string>
   <string name="morphe_debug_saved_push_notifications_title">Ekspor notifikasi dorong yang disimpan</string>

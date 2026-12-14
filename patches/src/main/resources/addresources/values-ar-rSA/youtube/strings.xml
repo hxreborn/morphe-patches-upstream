@@ -2021,7 +2021,7 @@ Second \"item\" text"</string>
   <string name="morphe_aislist_submit_already_blocklisted">هذه القناة موجودة بالفعل في قائمة حظر AiSList</string>
   <string name="morphe_aislist_submit_already_warnlisted">هذه القناة موجودة بالفعل في قائمة تحذير AiSList</string>
   <string name="morphe_aislist_submit_category_title">الإبلاغ عن قنوات الذكاء الاصطناعي</string>
-  <string name="morphe_aislist_submit_failed">AiSList غير متاح، حاول مرة أخرى لاحقاً</string>
+  <string name="morphe_aislist_submit_failed">AiSList غير متاح، حاول مرة أخرى لاحقًا</string>
   <string name="morphe_aislist_submit_failed_channel">تعذّر العثور على قناة هذا الفيديو</string>
   <string name="morphe_aislist_submit_failed_conflict">تعذّر على AiSList حفظ البلاغ، حاول مرة أخرى لاحقًا</string>
   <string name="morphe_aislist_submit_failed_rate_limit">تم إرسال عدد كبير جدًا من البلاغات، حاول مرة أخرى لاحقًا</string>
@@ -2069,6 +2069,9 @@ Second \"item\" text"</string>
   <string name="morphe_daily_video_limit_max_summary">أقصى عدد من الفيديوهات الفريدة التي يمكن مشاهدتها يوميًا قبل إخفاء الخلاصات. يتم إعادة الضبط تلقائيًا عند منتصف الليل</string>
   <string name="morphe_daily_video_limit_reached_message">تم الوصول إلى الحد اليومي للفيديوهات (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">تسجيل RenderNext</string>
+  <string name="morphe_debug_render_next_summary">يسجل العروض والنصوص والصور التي يرسمها RenderNext لكل مكون تخطيط. يمكن أن يساعد هذا في العثور على الأجزاء الداخلية للمكونات التي لا يظهرها تسجيل Litho</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"يسجل النصوص المرسومة على الشاشة، والتي قد تتضمن بيانات المستخدم مثل اسم قناتك وتعليقاتك"</string>
   <string name="morphe_debug_save_push_notifications_title">حفظ الإشعارات الفورية</string>
   <string name="morphe_debug_save_push_notifications_summary">حفظ الإشعارات الفورية المستلمة في ملف ضمن بيانات التطبيق. قد يتضمن الملف معلومات خاصة، مثل نصوص الإشعارات وأسماء القنوات</string>
   <string name="morphe_debug_saved_push_notifications_title">تصدير الإشعارات الفورية المحفوظة</string>

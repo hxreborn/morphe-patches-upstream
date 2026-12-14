@@ -2068,6 +2068,9 @@ Luettelo ladataan GitHubista ja videot suodatetaan laitteellasi."</string>
   <string name="morphe_daily_video_limit_max_summary">Enimmäismäärä uniikkeja videoita, jotka voi katsoa päivässä ennen syötteiden piilottamista. Nollautuu automaattisesti keskiyöllä</string>
   <string name="morphe_daily_video_limit_reached_message">Päivittäinen videorajoitus saavutettu (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext-lokitus</string>
+  <string name="morphe_debug_render_next_summary">Kirjaa näkymät, tekstit ja kuvat, jotka RenderNext piirtää kullekin asettelukomponentille. Tämä voi auttaa löytämään komponenttien sisäisiä osia, joita Litho-lokitus ei näytä</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Kirjaa näytölle piirrettävät tekstit, jotka voivat sisältää käyttäjätietoja, kuten kanavasi nimen ja kommentteja"</string>
   <string name="morphe_debug_save_push_notifications_title">Tallenna push-ilmoitukset</string>
   <string name="morphe_debug_save_push_notifications_summary">Tallentaa vastaanotetut push-ilmoitukset tiedostoon sovelluksen tietoihin. Tiedosto voi sisältää yksityisiä tietoja, kuten ilmoitustekstejä ja kanavien nimiä</string>
   <string name="morphe_debug_saved_push_notifications_title">Vie tallennetut push-ilmoitukset</string>

@@ -2068,6 +2068,9 @@ La lista se descarga de GitHub y los vídeos se filtran en tu dispositivo"</stri
   <string name="morphe_daily_video_limit_max_summary">Número máximo de videos únicos para ver por día antes de ocultar los feeds. Se restablece automáticamente a medianoche</string>
   <string name="morphe_daily_video_limit_reached_message">Límite diario de videos alcanzado (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">Registro de RenderNext</string>
+  <string name="morphe_debug_render_next_summary">Registra las vistas, textos e imágenes que RenderNext dibuja para cada componente de diseño. Esto puede ayudar a encontrar las partes internas de los componentes que el registro de Litho no muestra</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Registra los textos dibujados en pantalla, que pueden incluir datos del usuario, como el nombre de tu canal y los comentarios"</string>
   <string name="morphe_debug_save_push_notifications_title">Guardar notificaciones push</string>
   <string name="morphe_debug_save_push_notifications_summary">Guarda las notificaciones push recibidas en un archivo en los datos de la aplicación. El archivo puede incluir información privada, como los textos de las notificaciones y los nombres de los canales</string>
   <string name="morphe_debug_saved_push_notifications_title">Exportar notificaciones push guardadas</string>

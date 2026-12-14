@@ -2068,6 +2068,9 @@ Discovery нь YouTube-ийн cookie эсвэл бүртгэлийн мэдээ�
   <string name="morphe_daily_video_limit_max_summary">Фийдийг нуухаас өмнө өдөрт үзэхдээ хамгийн ихдээ хэдэн өөр видео үзэх вэ. Шөнийн дунд автоматаар шинэчлэгдэнэ</string>
   <string name="morphe_daily_video_limit_reached_message">Өдрийн видеоны хязгаар reached (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext лог бүртгэл</string>
+  <string name="morphe_debug_render_next_summary">Layout-ийн бүрэлдэхүүн хэсэг бүрт RenderNext-ийн зурж буй view, текст болон зургуудыг логт бүртгэнэ. Энэ нь Litho лог бүртгэлд харагддаггүй бүрэлдэхүүн хэсгүүдийн дотоод хэсгүүдийг олоход тусална</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Дэлгэц дээр зурагдсан текстийг логт бүртгэнэ, үүнд таны сувгийн нэр болон сэтгэгдэл зэрэг хэрэглэгчийн мэдээлэл багтаж болно"</string>
   <string name="morphe_debug_save_push_notifications_title">Push мэдэгдлүүдийг хадгалах</string>
   <string name="morphe_debug_save_push_notifications_summary">Хүлээн авсан push мэдэгдлүүдийг аппликейшны өгөгдлийн файлд хадгална. Энэхүү файл нь мэдэгдлийн текст болон сувгийн нэр зэрэг хувийн мэдээлэл агуулж болно</string>
   <string name="morphe_debug_saved_push_notifications_title">Хадгалагдсан push мэдэгдлүүдийг экспортлох</string>

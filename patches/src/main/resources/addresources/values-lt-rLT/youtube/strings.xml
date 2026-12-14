@@ -2068,6 +2068,9 @@ Sąrašas atsisiunčiamas iš „GitHub“, o vaizdo įrašai filtruojami jūsų
   <string name="morphe_daily_video_limit_max_summary">Maksimalus unikalių vaizdo įrašų skaičius, kuriuos galima peržiūrėti per dieną prieš paslėpus naujienų srautus. Automatiškai nuliminuojama vidurnaktį</string>
   <string name="morphe_daily_video_limit_reached_message">Pasiektas kasdienis vaizdo įrašų limitas (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">\"RenderNext\" žurnalo įrašai</string>
+  <string name="morphe_debug_render_next_summary">Užrašo vaizdus, tekstus ir paveikslėlius, kuriuos \"RenderNext\" nupiešia kiekvienam maketo komponentui. Tai gali padėti rasti komponentų vidines dalis, kurių Litho žurnalas nerodo</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Užrašo ekrane nupieštus tekstus, kurie gali apimti vartotojo duomenis, pavyzdžiui, jūsų kanalo pavadinimą ir komentarus"</string>
   <string name="morphe_debug_save_push_notifications_title">Išsaugoti stumimo pranešimus</string>
   <string name="morphe_debug_save_push_notifications_summary">Išsaugo gautus stumimo pranešimus į failą programėlės duomenyse. Faile gali būti privatus informacija, pavyzdžiui, pranešimų tekstai ir kanalų pavadinimai</string>
   <string name="morphe_debug_saved_push_notifications_title">Eksportuoti išsaugytus stumimo pranešimus</string>

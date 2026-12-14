@@ -2068,6 +2068,9 @@ Lîste ji GitHub tê daxistin û vîdyoyên li ser cîhaza te têne fîltrekirin
   <string name="morphe_daily_video_limit_max_summary">Hejmara herî zêde ya vîdyoyên cuda yên ku di rojê de werin temaşe kirin berî veşartina feedan. Di nîvê şevê de bi xwe ve tê nuhandin</string>
   <string name="morphe_daily_video_limit_reached_message">Sînorê rojane yê vîdyoyan gihîşt (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">Logginga RenderNext</string>
+  <string name="morphe_debug_render_next_summary">Dîtîm, nivîs û wêneyên ku RenderNext ji bo her pêkhatiya layoutê xêz dike log dike. Ev dikare bibe alîkar ku parçeyên hundurîn ên pêkhatiyan yên ku logginga Litho nîşan nade werin dîtin</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Nivîsên li ser ekranê xêzkirî log dike, ku dikare danyên bikaran wek navê kanala we û komentaran jî li wir hebin"</string>
   <string name="morphe_debug_save_push_notifications_title">Agahdariyên push biparêze</string>
   <string name="morphe_debug_save_push_notifications_summary">Agahdariyên push yên hatine girtin di fayleyekê de di daneyên aplikasyonê de diparêze. Fayle dikare agahiyên taybet, wekî nivîsên agahdariyê û navên kanal, beşdar bike</string>
   <string name="morphe_debug_saved_push_notifications_title">Agahdariyên push ên hatine parastin eksport bike</string>

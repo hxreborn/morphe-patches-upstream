@@ -2068,6 +2068,9 @@ Second \"item\" text"</string>
   <string name="morphe_daily_video_limit_max_summary">מספר מקסימלי של סרטונים ייחודיים לצפייה ביום לפני הסתרת פידים. מתאפס אוטומטית בחצות</string>
   <string name="morphe_daily_video_limit_reached_message">הגבלה יומית לסרטונים הגיעה לסופה (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">רישום RenderNext</string>
+  <string name="morphe_debug_render_next_summary">רושם את התצוגות, הטקסטים והתמונות ש-RenderNext מצייר עבור כל רכיב פריסה. הדבר יכול לסייע במציאת החלקים הפנימיים של רכיבים שרישום Litho אינו מציג</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"רושם את הטקסטים המצוירים על המסך, אשר עשויים לכלול נתוני משתמש כגון שם הערוץ והתגובות שלך"</string>
   <string name="morphe_debug_save_push_notifications_title">שמירת הודעות פוש</string>
   <string name="morphe_debug_save_push_notifications_summary">שומר הודעות פוש שהתקבלו לקובץ בנתוני האפליקציה. הקובץ עשוי לכלול מידע פרטי, כגון טקסטים של הודעות ושמות ערוצים</string>
   <string name="morphe_debug_saved_push_notifications_title">ייצוא הודעות פוש שנשמרו</string>

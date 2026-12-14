@@ -2068,6 +2068,9 @@ Orodha hii hupakuliwa kutoka GitHub na video huchujwa kwenye kifaa chako"</strin
   <string name="morphe_daily_video_limit_max_summary">Idadi ya juu ya video za kipekee za kutazama kwa siku kabla ya kuficha feed. Inajisafisha kiotomatiki saa sita usiku</string>
   <string name="morphe_daily_video_limit_reached_message">Kikomo cha kila siku cha video kimefikishwa (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">Kurekodi kwa RenderNext</string>
+  <string name="morphe_debug_render_next_summary">Hurekodi views, maandishi na picha ambazo RenderNext huchora kwa kila kipengele cha layout. Hii inaweza kusaidia kupata sehemu za ndani za vipengele ambavyo kurekodi kwa Litho hakuonyeshi</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Hurekodi maandishi yaliyochorwa kwenye skrini, ambayo yanaweza kujumuisha data ya mtumiaji kama vile jina la chaneli yako na maoni"</string>
   <string name="morphe_debug_save_push_notifications_title">Hifadhi arifa za push</string>
   <string name="morphe_debug_save_push_notifications_summary">Hifadhi arifa za push zilizopokelewa kwenye faili katika data ya programu. Faili hiyo inaweza kujumuisha taarifa binafsi, kama vile maandishi ya arifa na majina ya chaneli</string>
   <string name="morphe_debug_saved_push_notifications_title">Export arifa za push zilizohifadhiwa</string>

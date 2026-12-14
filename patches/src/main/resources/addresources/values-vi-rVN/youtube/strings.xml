@@ -2068,6 +2068,9 @@ Danh sách được tải xuống từ GitHub và video được lọc trên thi
   <string name="morphe_daily_video_limit_max_summary">Số lượng video duy nhất tối đa có thể xem mỗi ngày trước khi ẩn các nguồn cấp dữ liệu. Tự động đặt lại vào nửa đêm</string>
   <string name="morphe_daily_video_limit_reached_message">Đã đạt giới hạn video hàng ngày (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">Nhật ký RenderNext</string>
+  <string name="morphe_debug_render_next_summary">Ghi nhật ký các chế độ xem, văn bản và hình ảnh mà RenderNext vẽ cho mỗi thành phần bố cục. Điều này có thể giúp tìm thấy các phần bên trong của các thành phần mà nhật ký Litho không hiển thị</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Ghi nhật ký các văn bản được vẽ trên màn hình, có thể bao gồm dữ liệu người dùng như tên kênh và bình luận của bạn"</string>
   <string name="morphe_debug_save_push_notifications_title">Lưu thông báo đẩy</string>
   <string name="morphe_debug_save_push_notifications_summary">Lưu các thông báo đẩy nhận được vào một tệp trong dữ liệu ứng dụng. Tệp này có thể bao gồm thông tin riêng tư, chẳng hạn như nội dung thông báo và tên kênh</string>
   <string name="morphe_debug_saved_push_notifications_title">Xuất các thông báo đẩy đã lưu</string>

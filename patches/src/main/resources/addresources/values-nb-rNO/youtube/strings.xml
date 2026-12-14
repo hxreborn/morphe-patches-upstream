@@ -2068,6 +2068,9 @@ Listen lastes ned fra GitHub og videoer filtreres på enheten din"</string>
   <string name="morphe_daily_video_limit_max_summary">Maksimalt antall unike videoer som kan sees per dag før feeds skjules. Nullstilles automatisk ved midnatt</string>
   <string name="morphe_daily_video_limit_reached_message">Daglig videogrense nådd (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext-logging</string>
+  <string name="morphe_debug_render_next_summary">Logger for visninger, tekster og bilder som RenderNext tegner for hver layoutkomponent. Dette kan bidra til å finne de indre delene av komponenter som Litho-logging ikke viser</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Logger tekster som tegnes på skjermen, noe som kan inkludere brukerdata som kanalnavnet ditt og kommentarer"</string>
   <string name="morphe_debug_save_push_notifications_title">Lagre push-varslinger</string>
   <string name="morphe_debug_save_push_notifications_summary">Lagrer mottatte push-varslinger til en fil i app-dataene. Filen kan inneholde privat informasjon, som varslingstekster og kanalnavn</string>
   <string name="morphe_debug_saved_push_notifications_title">Eksporter lagrede push-varslinger</string>

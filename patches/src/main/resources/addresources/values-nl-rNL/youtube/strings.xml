@@ -2068,6 +2068,9 @@ De lijst wordt gedownload van GitHub en video's worden op uw apparaat gefilterd"
   <string name="morphe_daily_video_limit_max_summary">Maximaal aantal unieke video\'s om per dag te bekijken voordat feeds worden verborgen. Wordt automatisch gereset om middernacht</string>
   <string name="morphe_daily_video_limit_reached_message">Dagelijkse videolimiet bereikt (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext-logging</string>
+  <string name="morphe_debug_render_next_summary">Logt de weergaven, teksten en afbeeldingen die RenderNext tekent voor elk lay-outcomponent. Dit kan helpen om de interne onderdelen van componenten te vinden die Litho-logging niet weergeeft</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Logt de teksten die op het scherm worden getekend, wat gebruikersgegevens kan bevatten zoals je kanaalnaam en reacties"</string>
   <string name="morphe_debug_save_push_notifications_title">Pushmeldingen opslaan</string>
   <string name="morphe_debug_save_push_notifications_summary">Slaat ontvangen pushmeldingen op in een bestand in de appgegevens. Het bestand kan privégegevens bevatten, zoals meldingsteksten en kanaalnamen</string>
   <string name="morphe_debug_saved_push_notifications_title">Opgeslagen pushmeldingen exporteren</string>

@@ -2068,6 +2068,9 @@ Ang listahan ay idinada-download mula sa GitHub at ang mga video ay sinasala sa 
   <string name="morphe_daily_video_limit_max_summary">Maximum na bilang ng mga unique na video na panonoorin bawat araw bago itago ang mga feed. Awtomatikong nag-re-reset sa hatinggabi</string>
   <string name="morphe_daily_video_limit_reached_message">Naabot na ang daily video limit (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext logging</string>
+  <string name="morphe_debug_render_next_summary">I-log ang mga view, text at imahe na iginuguhit ng RenderNext para sa bawat layout component. Makakatulong ito upang mahanap ang mga panloob na bahagi ng mga component na hindi ipinapakita ng Litho logging</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"I-log ang mga text na iginuguhit sa screen, na maaaring maglaman ng data ng user gaya ng pangalan ng iyong channel at mga comment"</string>
   <string name="morphe_debug_save_push_notifications_title">I-save ang mga push notification</string>
   <string name="morphe_debug_save_push_notifications_summary">Isinasave ang mga natanggap na push notification sa isang file sa app data. Maaaring maglaman ang file ng pribadong impormasyon, gaya ng mga text ng notification at mga pangalan ng channel</string>
   <string name="morphe_debug_saved_push_notifications_title">I-export ang mga na-save na push notification</string>

@@ -2068,6 +2068,9 @@ Android एक्सेसिबिलिटी सेटिंग्स और 
   <string name="morphe_daily_video_limit_max_summary">फ़ीड छिपाने से पहले प्रतिदिन देखे जाने वाले अद्वितीय वीडियो की अधिकतम संख्या। यह आधी रात को अपने आप रीसेट हो जाता है</string>
   <string name="morphe_daily_video_limit_reached_message">दैनिक वीडियो सीमा पूरी हो गई (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext लॉगिंग</string>
+  <string name="morphe_debug_render_next_summary">उन व्यूज़, टेक्स्ट और इमेज को लॉग करता है जिन्हें RenderNext प्रत्येक लेआउट कंपोनेंट के लिए ड्रा करता है। यह कंपोनेंट्स के उन आंतरिक हिस्सों को खोजने में मदद कर सकता है जिन्हें Litho लॉगिंग नहीं दिखाता है</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"स्क्रीन पर ड्रा किए गए टेक्स्ट को लॉग करता है, जिसमें आपके चैनल का नाम और कमेंट्स जैसे यूज़र डेटा शामिल हो सकते हैं"</string>
   <string name="morphe_debug_save_push_notifications_title">पुश नोटिफ़िकेशन सेव करें</string>
   <string name="morphe_debug_save_push_notifications_summary">प्राप्त पुश नोटिफ़िकेशन को ऐप डेटा की एक फ़ाइल में सेव करता है। फ़ाइल में निजी जानकारी हो सकती है, जैसे नोटिफ़िकेशन टेक्स्ट और चैनल के नाम</string>
   <string name="morphe_debug_saved_push_notifications_title">सेव किए गए पुश नोटिफ़िकेशन एक्सपोर्ट करें</string>

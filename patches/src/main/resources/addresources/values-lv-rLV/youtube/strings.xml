@@ -2068,6 +2068,9 @@ Saraksts tiek lejupielādēts no GitHub, un video tiek filtrēti jūsu ierīcē"
   <string name="morphe_daily_video_limit_max_summary">Maksimālais unikālu video skaits, ko drīkst skatīt dienā, pirms tiek slēpts feeds. Automātiski atsakātīs pusnaktī</string>
   <string name="morphe_daily_video_limit_reached_message">Sniegts dienas video limits (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext žurnālveikšana</string>
+  <string name="morphe_debug_render_next_summary">Reģistrē skatījumus, tekstus un attēlus, kurus RenderNext zīmē katram izkārtojuma komponentam. Tas var palīdzēt atrast komponentu iekšējās daļas, kuras Litho žurnālveikšana neparāda</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Reģistrē ekrānā zīmētos tekstus, kas var ietvert lietotāja datus, piemēram, jūsu kanāla nosaukumu un komentārus"</string>
   <string name="morphe_debug_save_push_notifications_title">Saglabāt push paziņojumus</string>
   <string name="morphe_debug_save_push_notifications_summary">Saglabā saņemtos push paziņojumus failā lietotnes datijos. Fajls var saturēt privātu informāciju, piemēram, paziņojumu tekstu un kanālu nosērumus</string>
   <string name="morphe_debug_saved_push_notifications_title">Eksportēt saglabātos push paziņojumus</string>

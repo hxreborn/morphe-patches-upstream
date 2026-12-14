@@ -2068,6 +2068,9 @@ Android-ի հասանելիության կարգավորումները և հրա
   <string name="morphe_daily_video_limit_max_summary">Օրական դիտվող եզակի տեսանյութերի առավելագույն քանակը, նախքան ленտաները թաքցնելը: Ավտոմատ կերպով վերակայացվում է կեսգիշերին</string>
   <string name="morphe_daily_video_limit_reached_message">Տեսանյութերի օրական սահմանաչափը սպառված է (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext լոգավորում</string>
+  <string name="morphe_debug_render_next_summary">Լոգավորում է տեսարանները, տեքստերը և պատկերները, որոնք RenderNext-ը նկարում է յուրաքանչյուր դասավորության բաղադրիչի համար: Սա կարող է օգնել գտնել բաղադրիչների ներքին մասերը, որոնք Litho լոգավորումը չի ցույց տալիս</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Լոգավորում է էկրանին նկարված տեքստերը, որոնք կարող են ներառել օգտատիրոջ տվյալներ, ինչպիսիք են ձեր ալիքի անվանումը և մեկնաբանությունները"</string>
   <string name="morphe_debug_save_push_notifications_title">Պահպանել push ծանուցումները</string>
   <string name="morphe_debug_save_push_notifications_summary">Պահպանում է ստացված push ծանուցումները հավելվածի տվյալների ֆայլում: Ֆայլը կարող է ներառել գաղտնի տեղեկություններ, ինչպիսիք են ծանուցումների տեքստերը և ալիքների անվանումները</string>
   <string name="morphe_debug_saved_push_notifications_title">Արտահանել պահպանված push ծանուցումները</string>

@@ -2068,6 +2068,9 @@ Lista se preuzima sa GitHub-a, a video snimci se filtriraju na vašem uređaju"<
   <string name="morphe_daily_video_limit_max_summary">Maksimalan broj jedinstvenih video-zapisa za gledanje po danu pre skrivanja feed-ova. Automatski se resetuje u ponoć</string>
   <string name="morphe_daily_video_limit_reached_message">Dnevni limit video-zapisa je dostignut (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext zapisivanje</string>
+  <string name="morphe_debug_render_next_summary">Zapisuje prikaze, tekstove i slike koje RenderNext iscrtava za svaku komponentu izgleda. Ovo može pomoći u pronalaženju unutrašnjih delova komponenti koje Litho zapisivanje ne prikazuje</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Zapisuje tekstove iscrtane na ekranu, što može uključivati korisničke podatke kao što su naziv vašeg kanala i komentari"</string>
   <string name="morphe_debug_save_push_notifications_title">Sačuvaj push obaveštenja</string>
   <string name="morphe_debug_save_push_notifications_summary">Čuva primljena push obaveštenja u datoteku u podacima aplikacije. Datoteka može sadržati privatne informacije, kao što su tekstovi obaveštenja i nazivi kanala</string>
   <string name="morphe_debug_saved_push_notifications_title">Izvezi sačuvana push obaveštenja</string>

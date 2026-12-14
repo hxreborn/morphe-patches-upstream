@@ -2020,7 +2020,7 @@ Tá tuairiscí poiblí agus déantar athbhreithniú orthu sula gcuirtear cainéa
   <string name="morphe_aislist_submit_already_blocklisted">Tá an cainéal seo ar an liosta blocála AiSList cheana féin</string>
   <string name="morphe_aislist_submit_already_warnlisted">Tá an cainéal seo ar liosta rabhaidh AiSList cheana féin</string>
   <string name="morphe_aislist_submit_category_title">Tuairiscigh bealaí AI</string>
-  <string name="morphe_aislist_submit_failed">Níl AiSList ar fáil, déan iarracht arís níos déanaí</string>
+  <string name="morphe_aislist_submit_failed">Níl AiSList ar fáil; bain triail as arís níos déanaí.</string>
   <string name="morphe_aislist_submit_failed_channel">Ní féidir cainéal an fhíseáin seo a aimsiú</string>
   <string name="morphe_aislist_submit_failed_conflict">Níorbh fhéidir le AiSList an gearán a shábháil, déan iarracht arís ar ball</string>
   <string name="morphe_aislist_submit_failed_rate_limit">Seoladh an iomarca gearáin, déan iarracht arís ar ball</string>
@@ -2068,6 +2068,9 @@ Teorainneacha:
   <string name="morphe_daily_video_limit_max_summary">Uasmhéid físeán uathúil le féachaint orthu in aghaidh an lae sula gcuirtear fothaí i bhfolach. Athshocraíonn sé go huathoibríoch ag meán oíche.</string>
   <string name="morphe_daily_video_limit_reached_message">Sroichte an teorainn laethúil físeán (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">Logáil RenderNext</string>
+  <string name="morphe_debug_render_next_summary">Déanann sé logáil ar na radhairc, na téacsanna agus na híomhánna a tharraingíonn RenderNext do gach comhpháirt leagan amach. Is féidir leis seo cabhrú le codanna istigh de chomhpháirteanna a aimsiú, rudaí nach dtaispeánann logáil Litho.</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Déanann sé logáil ar na téacsanna a tharraingítear ar an scáileán; d’fhéadfadh sonraí úsáideora a bheith i gceist leo seo, amhail ainm do chainéil agus tuairimí."</string>
   <string name="morphe_debug_save_push_notifications_title">Sábháil fógraí brú</string>
   <string name="morphe_debug_save_push_notifications_summary">Sábhálann sé fógraí brú a fhaightear i gcomhad laistigh de shonraí an aip. Féadfaidh faisnéis phríobháideach a bheith sa chomhad, amhail téacsanna na bhfógraí agus ainmneacha cainéal</string>
   <string name="morphe_debug_saved_push_notifications_title">Easpórtáil fógraí brú sábháilte</string>

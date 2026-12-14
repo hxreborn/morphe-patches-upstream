@@ -2068,6 +2068,9 @@ Listinn er sóttur af GitHub og myndskeið eru síuð í tækinu þínu"</string
   <string name="morphe_daily_video_limit_max_summary">Hámarkstala einstakra myndbanda til að horfa á á hverjum degi áður en uppgangar eru faldar. Endurstillist sjálfkrafa uppi á miðnætti</string>
   <string name="morphe_daily_video_limit_reached_message">Dagleg markmið fyrir myndbönd náð (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext skráning</string>
+  <string name="morphe_debug_render_next_summary">Skráir sýnilega hluti, texta og myndir sem RenderNext teiknar fyrir hvern uppsetningarþátt. Þetta getur hjálpað til við að finna innri hluta þátta sem Litho skráning sýnir ekki</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Skráir texta sem teiknaðir eru á skjá, sem getur falið í sér notendagögn eins og heiti rásar þinnar og athugasemdir"</string>
   <string name="morphe_debug_save_push_notifications_title">Vista tilkynningum</string>
   <string name="morphe_debug_save_push_notifications_summary">Vistar móttáknar push-tilkynningar í skrá í gögnum appsins. Skráin getur innihaldið einkalegar upplýsingar, svo sem texta tilkynninga og nöfn rása</string>
   <string name="morphe_debug_saved_push_notifications_title">Útfluta vistar tilkynningar</string>

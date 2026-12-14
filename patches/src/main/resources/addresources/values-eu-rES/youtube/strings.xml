@@ -2068,6 +2068,9 @@ Zerrenda GitHub-etik deskargatzen da eta bideoak zure gailuan iragazten dira"</s
   <string name="morphe_daily_video_limit_max_summary">Eguneko bideo unikalen kopuru maximoa feed-ak ezkutatu aurretik. Gauerdian automatikoki berreskuratzen da</string>
   <string name="morphe_daily_video_limit_reached_message">Bideoen eguneroko limitea lortua da (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext logatzea</string>
+  <string name="morphe_debug_render_next_summary">RenderNext-ek layout komponentu bakoitzari hondartzen dion bistak, testuak eta irudiak logatzen ditu. Honek Litho logatzeak ez ditu erakutsen komponentuen barruko parteak aurkitzാൻ lagun dezake</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Pantailan hondartzen diren testuak logatzen ditu, eta horrek zure kanalaren izena eta komentarioak bezalako erabiltzaile datuak izan ditzake"</string>
   <string name="morphe_debug_save_push_notifications_title">Gorde push jakinarazpenak</string>
   <string name="morphe_debug_save_push_notifications_summary">Jakinarazpen push jasotuak aplikazioaren datuen fitxamen batean gordetzen ditu. Fitxamenak informazio pribatua izan dezake, jakinarazpen testuak eta kanalen izenak adibidez</string>
   <string name="morphe_debug_saved_push_notifications_title">Esportatu gorde dituzten push jakinarazpenak</string>

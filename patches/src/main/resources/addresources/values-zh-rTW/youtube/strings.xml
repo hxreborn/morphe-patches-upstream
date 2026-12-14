@@ -2066,6 +2066,9 @@ Android 無障礙設定和發行商刻意設定的位置可能會優先於此設
   <string name="morphe_daily_video_limit_max_summary">在隱藏動態饋送前，每天可觀看的最多不重複影片數量。將於午夜自動重置</string>
   <string name="morphe_daily_video_limit_reached_message">已達到每日影片限制 (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext 記錄</string>
+  <string name="morphe_debug_render_next_summary">記錄 RenderNext 為每個佈局元件繪製的視圖、文本和圖像。這有助於找到 Litho 記錄未顯示的元件內部零件</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"記錄螢幕上繪製的文本，其中可能包含您的頻道名稱和評論等使用者數據"</string>
   <string name="morphe_debug_save_push_notifications_title">儲存推播通知</string>
   <string name="morphe_debug_save_push_notifications_summary">將接收到的推播通知儲存至應用程式資料中的檔案。該檔案可能包含私密資訊，例如通知文字和頻道名稱</string>
   <string name="morphe_debug_saved_push_notifications_title">匯出已儲存的推播通知</string>

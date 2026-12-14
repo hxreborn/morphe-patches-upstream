@@ -1215,6 +1215,9 @@ YouTube CC ஆஃப் செய்யப்பட்டிருந்தா�
   <string name="morphe_daily_video_limit_max_summary">ஃபீட்களை மறைப்பதற்கு முன்பு ஒரு நாளைக்கு பார்க்கக்கூடிய அதிகபட்ச தனித்துவமான வீடியோக்களின் எண்ணிக்கை. நள்ளிரவில் தானாகவே மீட்டமைக்கப்படும்</string>
   <string name="morphe_daily_video_limit_reached_message">தினசரி வீடியோ வரம்பு எட்டப்பட்டது (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext பதிவு செய்தல்</string>
+  <string name="morphe_debug_render_next_summary">ஒவ்வொரு லேஅவுட் கூறுகளுக்கும் RenderNext வரையும் காட்சிகள், உரைகள் மற்றும் படங்களைப் பதிவு செய்கிறது. Litho பதிவு செய்தலில் காட்டப்படாத கூறுகளின் உட்பகுதிகளைக் கண்டறிய இது உதவும்</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"திரையில் வரையப்பட்ட உரைகளைப் பதிவு செய்கிறது, இதில் உங்கள் சேனல் பெயர் மற்றும் கருத்துகள் போன்ற பயனர் தரவுகள் இருக்கலாம்"</string>
   <string name="morphe_debug_save_push_notifications_title">புஷ் அறிவிப்புகளைச் சேமிக்கவும்</string>
   <string name="morphe_debug_save_push_notifications_summary">பெறப்பட்ட புஷ் அறிவிப்புகளை ஆப் டேட்டாவில் உள்ள ஒரு கோப்பில் சேமிக்கிறது. இந்தக் கோப்பில் அறிவிப்பு உரைகள் மற்றும் சேனல் பெயர்கள் போன்ற தனிப்பட்ட தகவல்கள் இருக்கலாம்</string>
   <string name="morphe_debug_saved_push_notifications_title">சேமிக்கப்பட்ட புஷ் அறிவிப்புகளை ஏற்றுமதி செய்யவும்</string>

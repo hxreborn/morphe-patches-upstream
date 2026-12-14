@@ -2068,6 +2068,9 @@ Lista este descărcată de pe GitHub și videoclipurile sunt filtrate pe dispozi
   <string name="morphe_daily_video_limit_max_summary">Numărul maxim de videoclipuri unice de vizionat pe zi înainte de ascunderea feed-urilor. Se resetează automat la miezul nopții</string>
   <string name="morphe_daily_video_limit_reached_message">Limita zilnică de videoclipuri a fost atinsă (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">Jurnalizare RenderNext</string>
+  <string name="morphe_debug_render_next_summary">Jurnalizează vizualizările, textele și imaginile pe care RenderNext le desenează pentru fiecare componentă de layout. Acest lucru poate ajuta la găsirea părților interne ale componentelor pe care jurnalizarea Litho nu le afișează</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Jurnalizează textele desenate pe ecran, care pot include date ale utilizatorului, cum ar fi numele canalului și comentariile tale"</string>
   <string name="morphe_debug_save_push_notifications_title">Salvează notificările push</string>
   <string name="morphe_debug_save_push_notifications_summary">Salvează notificările push primite într-un fișier în datele aplicației. Fișierul poate include informații private, cum ar fi textele notificărilor și numele canalelor</string>
   <string name="morphe_debug_saved_push_notifications_title">Exportă notificările push salvate</string>

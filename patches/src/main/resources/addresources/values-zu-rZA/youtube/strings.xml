@@ -2068,6 +2068,9 @@ Uhlu lulandwa ku-GitHub futhi amavidiyo ahlukaniswa kudivayisi yakho"</string>
   <string name="morphe_daily_video_limit_max_summary">Isibalo esiphezulu samavidiyo ahlukileyo okubuka ngosuku ngaphambi kokufihla ama-feed. Kubuyela emuva ngokuzenzakalelayo phakathi kobusuku</string>
   <string name="morphe_daily_video_limit_reached_message">Ufinyelele emkhawulweni wamavidiyo wansuku zonke (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">Ukubhala amalungu eRenderNext</string>
+  <string name="morphe_debug_render_next_summary">Ukubhala imibono, imibhalo nezithombe iRenderNext ezizidweba ekulayouti ngalinye lwenhlanganiso. Lokhu kungasiza ukuthola izingxenye ezangaphakathi zezinto iLitho logging engizikhombisizi</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Ukubhala imibhalo edwebwa esikrinini, okungase kube khona idatha yomsebenzisi efana negama lasechanelini lakho namakhomenti"</string>
   <string name="morphe_debug_save_push_notifications_title">Gcina izaziso ze-push</string>
   <string name="morphe_debug_save_push_notifications_summary">Gcina izaziso ze-push ezitholakele kufayela kudatha yohlelo. Ifayili lingase lihlanganise imininingwane eyimfihlo, efana nemibhalo yezaziso namagama ezinqubo</string>
   <string name="morphe_debug_saved_push_notifications_title">Thumela izaziso ze-push ezigcinwe ngaphandle</string>

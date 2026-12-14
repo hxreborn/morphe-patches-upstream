@@ -2068,6 +2068,9 @@ Nimekiri allalaaditakse GitHubist ja videod filtreeritakse teie seadmel"</string
   <string name="morphe_daily_video_limit_max_summary">Maksimaalne unikaalsete videote vaatamise arv päevas enne voogude peitmist. Läbeneb automaatselt südaööl</string>
   <string name="morphe_daily_video_limit_reached_message">Päevane videoliimitus on saavutatud (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNexti logimine</string>
+  <string name="morphe_debug_render_next_summary">Logib vaateid, tekste ja pilte, mida RenderNext joonistab iga paigutuse komponendi jaoks. See võib aidata leida komponentide siseosia, mida Litho logimine ei näita</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Logib ekraanile joonistatud tekste, mis võivad sisaldada kasutajandmeid, nagu teie kanali nimi ja kommentaarid"</string>
   <string name="morphe_debug_save_push_notifications_title">Salvesta push-teavitusi</string>
   <string name="morphe_debug_save_push_notifications_summary">Salvestab vastuvõetud push-teavitused rakenduse andmetesse faili. Fail võib sisaldada privaatset infot, näiteks teavituste tekste ja kanalite nimesid</string>
   <string name="morphe_debug_saved_push_notifications_title">Eksporteeri salvestatud push-teavitused</string>

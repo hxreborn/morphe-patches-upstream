@@ -2068,6 +2068,9 @@ Second \"item\" text"</string>
   <string name="morphe_daily_video_limit_max_summary">จำนวนวิดีโอที่ไม่ซ้ำกันสูงสุดที่จะรับชมต่อวันก่อนซ่อนฟีด จะรีเซ็ตโดยอัตโนมัติในเวลาเที่ยงคืน</string>
   <string name="morphe_daily_video_limit_reached_message">ถึงขีดจำกัดวิดีโอรายวันแล้ว (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">การบันทึก RenderNext</string>
+  <string name="morphe_debug_render_next_summary">บันทึกมุมมอง ข้อความ และรูปภาพที่ RenderNext วาดสำหรับแต่ละส่วนประกอบของเลย์เอาต์ สิ่งนี้สามารถช่วยค้นหาส่วนภายในของส่วนประกอบที่การบันทึกของ Litho ไม่แสดง</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"บันทึกข้อความที่วาดบนหน้าจอ ซึ่งอาจรวมถึงข้อมูลผู้ใช้ เช่น ชื่อช่องและความคิดเห็นของคุณ"</string>
   <string name="morphe_debug_save_push_notifications_title">บันทึกการแจ้งเตือนแบบพุช</string>
   <string name="morphe_debug_save_push_notifications_summary">บันทึกการแจ้งเตือนแบบพุชที่ได้รับลงในไฟล์ในข้อมูลแอป ไฟล์นี้อาจมีข้อมูลส่วนตัว เช่น ข้อความแจ้งเตือนและชื่อช่องทาง</string>
   <string name="morphe_debug_saved_push_notifications_title">ส่งออกการแจ้งเตือนแบบพุชที่บันทึกไว้</string>

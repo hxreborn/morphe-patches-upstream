@@ -2068,6 +2068,9 @@ Second \"item\" text"</string>
   <string name="morphe_daily_video_limit_max_summary">Μέγιστος αριθμός μοναδικών βίντεο για προβολή ανά ημέρα πριν από την απόκρυψη των feeds. Επαναπροσδιορίζεται αυτόματα τα μεσάνυχτα</string>
   <string name="morphe_daily_video_limit_reached_message">Το ημερήσιο όριο βίντεο έχει raggiunto (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">Καταγραφή RenderNext</string>
+  <string name="morphe_debug_render_next_summary">Καταγράφει τις προβολές, τα κείμενα και τις εικόνες που σχεδιάζει το RenderNext για κάθε συστατικό διάταξης. Αυτό μπορεί να βοηθήσει στην εύρεση των εσωτερικών τμημάτων των συστατικών που η καταγραφή του Litho δεν εμφανίζει</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Καταγράφει τα κείμενα που σχεδιάζονται στην οθόνη, τα οποία μπορεί να περιλαμβάνουν δεδομένα χρήστη, όπως το όνομα του καναλιού σας και σχόλια"</string>
   <string name="morphe_debug_save_push_notifications_title">Αποθήκευση ειδοποιήσεων Push</string>
   <string name="morphe_debug_save_push_notifications_summary">Αποθηκεύει τις ειδοποιήσεις push που ελήφθησαν σε ένα αρχείο στα δεδομένα της εφαρμογής. Το αρχείο μπορεί να περιλαμβάνει ιδιωτικές πληροφορίες, όπως κείμενα ειδοποιήσεων και ονόματα καναλιών</string>
   <string name="morphe_debug_saved_push_notifications_title">Εξαγωγή αποθηκευμένων ειδοποιήσεων push</string>

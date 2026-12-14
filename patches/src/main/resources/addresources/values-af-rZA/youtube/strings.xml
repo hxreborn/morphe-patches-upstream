@@ -2068,6 +2068,9 @@ Die lys word van GitHub afgelaai en video's word op jou toestel gefiltreer"</str
   <string name="morphe_daily_video_limit_max_summary">Maksimum aantal unieke video­s om per dag te kyk voordat feeds versteek word. Stel outomaties terug teen middernag</string>
   <string name="morphe_daily_video_limit_reached_message">Daaglikse video-limiet bereik (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext-logging</string>
+  <string name="morphe_debug_render_next_summary">Registre die aansigte, tekste en beelde wat RenderNext vir elke uitlegkomponent teken. Dit kan help om die innerlike dele van komponente te vind wat Litho-logging nie wys nie</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Registre die tekste wat op die skerm geteken word, wat gebruikersdata soos jou kanaalnaam en kommentare kan insluit"</string>
   <string name="morphe_debug_save_push_notifications_title">Stoor stootkennisgewings</string>
   <string name="morphe_debug_save_push_notifications_summary">Stoor ontvangde stootkennisgewings in \'n lêer in die toepassingdata. Die lêer kan privaat inligting insluit, soos kennisgewingtekste en kanaalname</string>
   <string name="morphe_debug_saved_push_notifications_title">Voer gestoorde stootkennisgewings uit</string>

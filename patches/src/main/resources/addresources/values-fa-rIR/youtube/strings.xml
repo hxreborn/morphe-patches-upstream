@@ -2067,6 +2067,9 @@ Discovery تنها شناسه ویدیو را ارسال می‌کند و کوک
   <string name="morphe_daily_video_limit_max_summary">حداکثر تعداد ویدیوهای منحصربه‌فرد برای تماشا در روز قبل از پنهان کردن فیدها. در نیمه‌شب به‌طور خودکار بازنشانی می‌شود</string>
   <string name="morphe_daily_video_limit_reached_message">حد ویدیوهای روزانه به پایان رسید (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">ثبت وقایع RenderNext</string>
+  <string name="morphe_debug_render_next_summary">نماها، متون و تصاویری را که RenderNext برای هر جزء لایه رسم می‌کند، ثبت می‌کند. این کار می‌تواند به یافتن بخش‌های داخلی اجزایی که ثبت وقایع Litho نمایش نمی‌دهد، کمک کند</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"متون رسم شده روی صفحه را ثبت می‌کند، که می‌تواند شامل داده‌های کاربر مانند نام کانال و نظرات شما باشد"</string>
   <string name="morphe_debug_save_push_notifications_title">ذخیره اعلان‌های فشاری</string>
   <string name="morphe_debug_save_push_notifications_summary">اعلان‌های فشاری دریافت‌شده را در فایلی در داده‌های برنامه ذخیره می‌کند. این فایل می‌تواند شامل اطلاعات خصوصی، مانند متن اعلان‌ها و نام کانال‌ها باشد</string>
   <string name="morphe_debug_saved_push_notifications_title">خروجی گرفتن از اعلان‌های فشاری ذخیره‌شده</string>

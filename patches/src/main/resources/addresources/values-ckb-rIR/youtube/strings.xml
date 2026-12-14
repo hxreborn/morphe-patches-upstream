@@ -2069,6 +2069,9 @@ Discovery تەنها IDی ڤیدیۆکە دەنێرێت، نەک کوکییەک�
   <string name="morphe_daily_video_limit_max_summary">زۆرترین ژمارەی ڤیدیۆی جیاواز کە دەکرێت لە ڕۆژێکدا بینرێن پێش ئەوەی فیدەکان بشاردرێنەوە. لە نیوەی شەودا بە شێوەیەکی ئۆتۆماتیکی نوێ دەبێتەوە</string>
   <string name="morphe_daily_video_limit_reached_message">کۆتایی سنووری ڕۆژانەی ڤیدیۆکان گەیشت (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">تۆمارکردنی RenderNext</string>
+  <string name="morphe_debug_render_next_summary">ئەو دیمەنانە، دەقانە و وێنانە تۆمار دەکات کە RenderNext بۆ هەر پێکهاتەیەکی ڕێکخستن دەکێشێت. ئەمە دەتوانێت یارمەتیدەر بێت بۆ دۆزینەوەی بەشە ناوخۆییەکانی ئەو پێکهاتانەی کە تۆمارکردنی Litho نیشانی نادەن</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"ئەو دەقانە تۆمار دەکات کە لەسەر شاشە دەکێشرێن، کە دەکرێت داتای بەکارهێنەر لەوانە ناوەکەی چەناڵەکەت و کۆمێنتەکانی لەخۆبگرێت"</string>
   <string name="morphe_debug_save_push_notifications_title">پاشکەوتکردنی ئاگادارکردنەوەکانی پاڵدان</string>
   <string name="morphe_debug_save_push_notifications_summary">ئاگادارکردنەوەکانی پاڵدانی وەرگیراو لە فایلێکدا لە داتای ئەپەکەدا پاشکەوت دەکات. فایلەکە دەکرێت زانیاری تایبەتی تێدا بێت، وەک دەقەکانی ئاگادارکردنەوە و ناوی چەناڵەکان</string>
   <string name="morphe_debug_saved_push_notifications_title">هەناردەکردنی ئاگادارکردنەوەکانی پاڵدانی پاشکەوتکراو</string>

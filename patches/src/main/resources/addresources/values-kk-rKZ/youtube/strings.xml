@@ -2068,6 +2068,9 @@ Android қолжетімділік параметрлері және жария�
   <string name="morphe_daily_video_limit_max_summary">Ленталарды жасырмас бұрын күніне көруге болатын бірегей бейнебаяндардың максималды саны. Түнгі жартыда автоматты түрде sıғырылады</string>
   <string name="morphe_daily_video_limit_reached_message">Күнделікті бейнебаян лимиті қолжетілді (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext логтары</string>
+  <string name="morphe_debug_render_next_summary">RenderNext әрбір лейаут компоненті үшін салатын көріністерді, мәтіндерді және кескіндерді логқа жазады. Бұл Litho логтары көрсетпейтін компоненттердің ішкі бөліктерін табуға көмектеседі</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Экранда көрсетілген мәтіндерді логқа жазады, оған арнаңыздың атауы мен пікірлері сияқты пайдаланушы мәліметтері кіруі мүмкін"</string>
   <string name="morphe_debug_save_push_notifications_title">Push-хабарландыруларды сақтау</string>
   <string name="morphe_debug_save_push_notifications_summary">Алынған push-хабарландыруларды қолданба деректеріндегі файлға сақтайды. Файл хабарландыру мәтіндері мен арна атаулары сияқты жеке ақпаратты қамтуы мүмкін</string>
   <string name="morphe_debug_saved_push_notifications_title">Сақталған push-хабарландыруларды экспорттау</string>

@@ -2067,6 +2067,9 @@ Seznam se stahuje z GitHubu a videa jsou filtrována na vašem zařízení"</str
   <string name="morphe_daily_video_limit_max_summary">Maximální počet unikátních videí ke zhlédnutí za den před skrytím feedů. Automaticky se resetuje o půlnoci</string>
   <string name="morphe_daily_video_limit_reached_message">Denní limit videí byl dosažen (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">Logování RenderNext</string>
+  <string name="morphe_debug_render_next_summary">Loguje zobrazení, texty a obrázky, které RenderNext vykresluje pro každou komponentu rozvržení. To může pomoci najít vnitřní části komponent, které logování Litho nezobrazuje</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Loguje texty vykreslené na obrazovce, které mohou obsahovat uživatelská data, jako je název vašeho kanálu a komentáře"</string>
   <string name="morphe_debug_save_push_notifications_title">Ukládat push notifikace</string>
   <string name="morphe_debug_save_push_notifications_summary">Ukládá přijaté push notifikace do souboru v datech aplikace. Soubor může obsahovat soukromé informace, jako jsou texty notifikací a názvy kanálů</string>
   <string name="morphe_debug_saved_push_notifications_title">Exportovat uložené push notifikace</string>

@@ -2068,6 +2068,9 @@ A lista a GitHubról töltődik le, és a videók az eszközödön kerülnek sz�
   <string name="morphe_daily_video_limit_max_summary">A naponta nézhető egyedi videók maximális száma a hírfolyamok rejtése előtt. Éjfélekor automatikusan alaphelyzetbe áll</string>
   <string name="morphe_daily_video_limit_reached_message">A napi videókquota elérte (%1$s / %2$s)</string>
   <!-- misc.debugging.enableDebuggingPatch -->
+  <string name="morphe_debug_render_next_title">RenderNext naplózása</string>
+  <string name="morphe_debug_render_next_summary">Naplózza azokat a nézeteket, szövegeket és képeket, amelyeket a RenderNext minden egyes elrendezési komponenshez kirajzol. Ez segíthet megtalálni a komponensek olyan belső részeit, amelyeket a Litho naplózás nem mutat</string>
+  <string name="morphe_debug_render_next_user_dialog_message">"Naplózza a képernyőn megjelenő szövegeket, amelyek tartalmazhatnak felhasználói adatokat, például a csatorna nevét és hozzászólásokat"</string>
   <string name="morphe_debug_save_push_notifications_title">Push értesítések mentése</string>
   <string name="morphe_debug_save_push_notifications_summary">Menti a kapott push értesítéseket egy fájlba az alkalmazás adatain belül. A fájl olyan privát információkat tartalmazhat, mint például értesítési szövegek és csatornanévvel</string>
   <string name="morphe_debug_saved_push_notifications_title">Mentett push értesítések exportálása</string>
